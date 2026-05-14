@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "module": "ES2015",
+    "target": "ES2015",
+    "checkJs": true
+  },
+  "exclude": ["node_modules"],
+  "files": ["node_modules/@zeppos/device-types/dist/index.d.ts"]
+}

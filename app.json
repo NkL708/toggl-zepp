@@ -1,0 +1,40 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 999999,
+    "appName": "Toggl Zepp",
+    "appType": "app",
+    "version": {
+      "code": 1,
+      "name": "0.1.0"
+    },
+    "icon": "png/icon.png",
+    "vender": "nkl",
+    "description": "Toggl Track integration for Zepp OS"
+  },
+  "permissions": ["data:os.device.info", "device:os.local_storage"],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "3.6.0",
+      "target": "3.6.0",
+      "minVersion": "3.6"
+    }
+  },
+  "debug": false,
+  "defaultLanguage": "en-US",
+  "targets": {
+    "gt": {
+      "module": {
+        "page": {
+          "pages": ["page/home/index.page"]
+        }
+      },
+      "platforms": [
+        {
+          "st": "s"
+        }
+      ],
+      "designWidth": 390
+    }
+  }
+}

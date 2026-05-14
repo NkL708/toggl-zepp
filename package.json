@@ -1,0 +1,14 @@
+{
+  "name": "toggl-zepp",
+  "version": "0.1.0",
+  "description": "Toggl Track integration for Zepp OS",
+  "main": "app.js",
+  "author": "nkl",
+  "license": "GPL-3.0",
+  "devDependencies": {
+    "@zeppos/device-types": "^3.0.0"
+  },
+  "dependencies": {
+    "@zeppos/zml": "^0.0.9"
+  }
+}
